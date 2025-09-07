@@ -1,0 +1,36 @@
+[tool.poetry]
+name = "flask-rag-backend"
+version = "0.1.0"
+description = "Flask-based RAG backend with preserved API surface"
+authors = ["You <you@example.com>"]
+readme = "README.md"
+packages = [{ include = "backend" }]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+Flask = "^3.0.0"
+flask-cors = "^4.0.0"
+SQLModel = "^0.0.21"
+SQLAlchemy = "^2.0.29"
+psycopg2-binary = "^2.9.9"
+python-dotenv = "^1.0.1"
+passlib = { version = "^1.7.4", extras = ["bcrypt"] }
+python-jose = "^3.3.0"
+loguru = "^0.7.2"
+
+# LangChain + OpenAI + Vectorstore
+langchain = "^0.2.11"
+langchain-openai = "^0.1.17"
+langchain-community = "^0.2.10"
+unstructured = "^0.15.0"
+
+# Server
+gunicorn = "^22.0.0"
+uvicorn = "^0.30.0"
+
+pydantic = "^2.7.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.2.0"
+black = "^24.4.0"
+ruff = "^0.5.0"

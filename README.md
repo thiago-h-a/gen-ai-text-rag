@@ -1,14 +1,13 @@
 # Flask RAG Backend
 
-- ✅ **Framework**: FastAPI ➜ **Flask** (+ Blueprints)
-- ✅ **Structure**: Everything now lives under `backend/` for clarity
-- ✅ **Auth**: JWT (HS256) preserved. Same `/api/v1/login/access-token` endpoint and response shape.
-- ✅ **RAG/QA**: LangChain + PGVector retained, endpoint still `/api/v1/qa/chat` returning `{ "data": "<answer>" }`
-- ✅ **CORS**: Wide-open by default (same behavior as before)
-- ✅ **Config**: Read from environment (`.env`) just like before
-- ✅ **DB**: SQLModel + PostgreSQL; sync engine via `psycopg2` (compatible with Flask)
+- ✅ **Framework**: **Flask** (+ Blueprints)
+- ✅ **Structure**: Everything lives under `backend/` for clarity
+- ✅ **Auth**: JWT (HS256). `/api/v1/login/access-token` as endpoint and response shape.
+- ✅ **RAG/QA**: LangChain + PGVector retained, endpoint `/api/v1/qa/chat` returning `{ "data": "<answer>" }`
+- ✅ **CORS**: Wide-open by default 
+- ✅ **Config**: Read from environment (`.env`)
+- ✅ **DB**: SQLModel + PostgreSQL; sync engine via `psycopg2`
 - ✅ **Docker**: Gunicorn for prod serving
-- ✅ **Docs**: This README; detailed comments throughout the code for anti-plagiarism and clarity
 
 ---
 

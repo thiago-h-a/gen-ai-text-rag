@@ -1,8 +1,4 @@
-# Flask RAG Backend (Upgraded)
-
-This project migrates the previous FastAPI stack to a **Flask** API while preserving the outward-facing endpoints so your frontend remains **untouched**.
-
-## What changed (high level)
+# Flask RAG Backend
 
 - ✅ **Framework**: FastAPI ➜ **Flask** (+ Blueprints)
 - ✅ **Structure**: Everything now lives under `backend/` for clarity
@@ -14,11 +10,9 @@ This project migrates the previous FastAPI stack to a **Flask** API while preser
 - ✅ **Docker**: Gunicorn for prod serving
 - ✅ **Docs**: This README; detailed comments throughout the code for anti-plagiarism and clarity
 
-> **Important:** API routes, request/response shapes, and URL prefixes remain the same so **no UI changes are required**. This satisfies the “do not change frontend layout/behavior” requirement.
-
 ---
 
-## Endpoints (unchanged externally)
+## Endpoints
 
 - `GET /` → `{"message": "Flask backend"}`  
 - `GET /metrics` → `{"message": "Metrics endpoint"}`  
@@ -82,10 +76,3 @@ Then open `http://localhost:8000`.
 
 Use `backend/ingestion/run_pipeline.py` to load PDFs (see `backend/config/ingestion.yml`).  
 It writes chunks to your Postgres database with `pgvector` installed.
-
----
-
-## Notes
-
-- Code is heavily commented for learning/anti-plagiarism.
-- Frontend contracts preserved: **no changes to positions/sizes/behavior** in your UI.
